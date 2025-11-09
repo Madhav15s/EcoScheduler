@@ -1,0 +1,51 @@
+profile: Balanced
+
+features:
+  dynamic_modes: true
+  analytics: true
+  learning: true
+  predictive: true
+  reporting: true
+
+defer_threshold: 0.65
+throttle_threshold: 0.45
+
+idle_cpu_threshold: 3.0
+idle_delay_secs: 120
+hysteresis_ms: 1500
+
+allow_sigstop: true
+
+never_stop:
+  - "chrome"
+  - "code"
+  - "firefox"
+  - "steam"
+  - "edge"
+
+ignore_names:
+  - "systemd"
+  - "dbus"
+  - "agetty"
+  - "rsyslogd"
+  - "cron"
+  - "timesyncd"
+  - "resolved"
+  - "wsl-pro-service"
+  - "relay"
+  - "sessionleader"
+  - "bash"
+  - "python"
+  - "streamlit"
+  - "run_ecoscheduler"
+  - "cmd.exe"
+  - "powershell"
+  - "conhost"
+
+action_log: /tmp/es_actions.jsonl
+feedback_log: /tmp/es_feedback.jsonl
+model_path: /tmp/es_model.json
+mode_bridge: /tmp/es_mode.json
+energy_log: /tmp/es_energy.jsonl
+pred_log: /tmp/es_predictions.jsonl
+weekly_report: /tmp/es_report.html
